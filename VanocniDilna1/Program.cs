@@ -11,7 +11,7 @@ class Program
 
         List<string> _sezanmdarku = new List<string>();
         string darek;
-        Console.ForegroundColor = ConsoleColor.Green;
+        Console.ForegroundColor = ConsoleColor.DarkBlue;
         Console.WriteLine("Napis jeziskovi co chces k vanocum");
         Console.WriteLine("Pro zkonceni zmacknete ENTER\n");
         Console.ForegroundColor = ConsoleColor.White;
@@ -23,6 +23,24 @@ class Program
                 _sezanmdarku.Add(darek);
             }
         } while (!string.IsNullOrWhiteSpace(darek));
+        
+        VypisDarku(_sezanmdarku);
+        
+        static void VypisDarku(List<string> gifts)
+        {
+            Console.WriteLine("\n--- Seznam dárků ---");
+            
+            if (gifts.Count == 0)
+            {
+                Console.WriteLine("Žádné dárky nebyly zapsány.");
+                return;
+            }
+
+            for (int i = 0; i < gifts.Count; i++)
+            {
+                Console.WriteLine($"{i + 1}. {gifts[i]}");
+            }
+        }
 
 
     }
