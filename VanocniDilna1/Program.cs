@@ -41,6 +41,21 @@ class Program
                 Console.WriteLine($"{i + 1}. {gifts[i]}");
             }
         }
+        
+        Pocetdarku(_sezanmdarku);
+
+        static void Pocetdarku(List<string> gifts)
+        {
+            Console.ForegroundColor = ConsoleColor.DarkMagenta;
+            Console.WriteLine($"\nCelkový počet dárků: {gifts.Count}");
+            Console.ForegroundColor = ConsoleColor.White;
+            Console.WriteLine("\nStiskněte Enter pro ukončení programu...");
+            Console.ReadLine();
+        }
+       
+        
+
+
 
 
     }
